@@ -14,7 +14,7 @@ Its main components include:
 
 ## 1. Log-Kernel Attention
 
-One of Pirion's central architectural components is its custom log-kernel attention mechanism.
+One of Locust's central architectural components is its custom log-kernel attention mechanism.
 
 Rather than directly using conventional softmax attention or a fixed positive feature map, Pirion constructs a learned kernel through transformations in logarithmic feature space.
 
