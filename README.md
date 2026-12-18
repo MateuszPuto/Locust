@@ -76,8 +76,6 @@ This formulation allows causal attention to be computed using cumulative states 
 
 The resulting attention mechanism has linear sequence-length complexity for a fixed feature dimension.
 
-An important aspect of this design is that the kernel transformation is learned rather than relying exclusively on a predetermined feature mapping.
-
 ## 2. Causal Convolution over Attention Outputs
 
 Locust incorporates causal 1D convolution directly into its attention processing pipeline.
