@@ -206,10 +206,13 @@ Pirion is an experimental research project. Its components are being investigate
 Future work includes:
 
 - Further evaluation of log-kernel attention against alternative linear attention mechanisms.
-- Ablations of the convolutional component.
 - Investigation of recurrent iteration counts and weight sharing.
 - Scaling experiments across different model sizes.
 - Evaluation of long-context language modeling performance.
 - Comparisons against conventional Transformer architectures.
 
 The goal is to establish which architectural components provide measurable improvements in model quality, computational efficiency, and scaling behavior.
+
+## Files
+
+The main reference file for this project is mu.py containing the code to run 25M experiment.
