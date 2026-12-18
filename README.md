@@ -16,7 +16,7 @@ Its main components include:
 
 One of Locust's central architectural components is its custom log-kernel attention mechanism.
 
-Rather than directly using conventional softmax attention or a fixed positive feature map, Pirion constructs a learned kernel through transformations in logarithmic feature space.
+Rather than directly using conventional softmax attention or a fixed positive feature map, Locust constructs a learned kernel through transformations in logarithmic feature space.
 
 ### Mathematical formulation
 
@@ -78,7 +78,7 @@ An important aspect of this design is that the kernel transformation is learned 
 
 ## 2. Causal Convolution over Attention Outputs
 
-Pirion incorporates causal 1D convolution directly into its attention processing pipeline.
+Locust incorporates causal 1D convolution directly into its attention processing pipeline.
 
 Instead of treating attention as the final token-mixing operation, the architecture applies convolution to the gated attention outputs.
 
