@@ -146,8 +146,6 @@ This separates computational depth from the number of independently parameterize
 
 The approach explores whether iterative refinement using shared parameters can provide additional computational depth without proportionally increasing parameter count.
 
-Importantly, this is not simply a Transformer with a couple of recurrent layers added to its stack. Weight-shared iterative computation is itself an architectural design principle.
-
 ## 5. Training Results
 
 ### Initial 25M-Parameter Experiment
