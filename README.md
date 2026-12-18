@@ -1,6 +1,6 @@
 # Locust
 
-``` "The locusts have no king, yet go they forth all of them by bands." - Proverbs 30:27 ```
+``` "locusts have no king, yet they advance together in ranks" - Proverbs 30:27 ```
 
 **Locust is an experimental neural network architecture implementing efficient attention, learned kernel transformations, causal convolution, sparse computation, and recurrent depth.**
 
