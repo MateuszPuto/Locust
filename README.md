@@ -1,5 +1,7 @@
 # Locust
 
+"The locusts have no king, yet go they forth all of them by bands." - Proverbs 30:27
+
 **Locust is an experimental neural network architecture implementing efficient attention, learned kernel transformations, causal convolution, sparse computation, and recurrent depth.**
 
 The architecture investigates alternatives to conventional Transformer designs, with particular emphasis on maintaining computational efficiency over long contexts while introducing more expressive information-processing mechanisms.
