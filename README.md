@@ -5,7 +5,7 @@ Pirion uses a learned log-kernel transformation to construct positive feature ma
 The feature map begins with:
 
 $$
-\phi(x) = \operatorname{softplus}(x) + \epsilon
+\phi(x) = \mathrm{softplus}(x) + \epsilon
 $$
 
 The learned transformation operates in log space:
@@ -18,7 +18,7 @@ To maintain numerical stability, the transformed values are clipped:
 
 $$
 \log \psi(x) =
-\operatorname{clip}(W\log \phi(x)+b,-10,10)
+\mathrm{clip}(W\log \phi(x)+b,-10,10)
 $$
 
 Equivalently, the transformation can be expressed as a learned multiplicative combination:
