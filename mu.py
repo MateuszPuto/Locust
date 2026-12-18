@@ -242,9 +242,7 @@ def train():
         d_kernel=D_KERNEL,
         kernel_size=KERNEL_SIZE
     ).to(device)
-    
-    model.load_state_dict(torch.load("fineweb_model.pt", map_location=device))
-    
+        
     total_params = sum(p.numel() for p in model.parameters())
     print(f"Total parameters: {total_params:,}")
 
@@ -270,14 +268,14 @@ def train():
     )
 
     print("Loading FineWeb-Edu stream...")
-    dataset = load_dataset("HuggingFaceFW/fineweb-edu", name="sample-10BT", split="train", streaming=True).skip(5100 * PHYSICAL_BATCH_SIZE * ACCUMULATION_STEPS)
+    dataset = load_dataset("HuggingFaceFW/fineweb-edu", name="sample-10BT", split="train", streaming=True)
 
     model.train()
     optimizer_muon.zero_grad()
     optimizer_adamw.zero_grad()
     
     buffer = []
-    steps = 5100
+    steps = 0
     micro_step = 0
     running_loss = 0.0
 
