@@ -85,8 +85,6 @@ Instead of treating attention as the final token-mixing operation, the architect
 The resulting computation is:
 
 $$
-Y_{\mathrm{gated}}
-=
 Y_{\mathrm{attention}}\odot G
 $$
 
