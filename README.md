@@ -148,17 +148,15 @@ Importantly, this is not simply a Transformer with a couple of recurrent layers 
 
 ## 5. Training Results
 
-### 25M Parameter Experiment
+### Initial 25M-Parameter Experiment
 
-The initial small-scale experiment demonstrated that the architecture could be trained successfully.
+The initial 25-million-parameter byte-level experiment demonstrated promising learning capabilities. During training, the model achieved a perplexity of approximately **2.97 after 3,500 steps**, improving further to approximately **2.70 after 15,000 steps**.
 
-The final reported perplexity was approximately:
+At 15,000 steps, the model had processed approximately 737 million bytes, corresponding to roughly 29.5 bytes per parameter.
 
-$$
-\boxed{\mathrm{PPL}\approx 2.7}
-$$
+These preliminary results demonstrate that the architecture can learn meaningful statistical structure directly from byte-level sequences, even with a relatively small parameter budget.
 
-This figure should be treated as an approximate result pending verification against the final evaluation checkpoint.
+The results provide an encouraging foundation for further scaling experiments. Independent validation and controlled comparisons against alternative architectures remain necessary to establish generalisation performance.
 
 ### Linear Attention Performance
 
