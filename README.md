@@ -112,7 +112,7 @@ Pirion also incorporates sparse Mixture-of-Experts computation.
 
 Instead of activating every expert for every token, a routing mechanism selects a subset of experts.
 
-In the 64-expert configuration, 8 experts are activated per token.
+In the large-scale experiment 64-expert configuration, 8 experts are activated per token.
 
 This provides a larger pool of specialized feed-forward parameters without requiring every expert to participate in every forward pass.
 
