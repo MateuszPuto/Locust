@@ -32,16 +32,6 @@ $$
 \log\psi(x)=W\log\phi(x)+b
 $$
 
-For numerical stability, the logarithmic representation is clipped:
-
-$$
-\log\psi(x)=
-\mathrm{clip}
-\left(
-W\log\phi(x)+b,-10,10
-\right)
-$$
-
 The resulting feature map can equivalently be expressed as:
 
 $$
