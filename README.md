@@ -85,7 +85,7 @@ Instead of treating attention as the final token-mixing operation, the architect
 The resulting computation is:
 
 $$
-Y_{\mathrm{attention}}\odot G
+Y_{gated} = Y_{\mathrm{attention}}\odot G
 $$
 
 The gated representations are reshaped into a head-oriented representation and processed using causal convolution:
