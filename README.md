@@ -108,7 +108,7 @@ The combination provides two complementary forms of information mixing:
 
 ## 3. Sparse Mixture of Experts
 
-Pirion also incorporates sparse Mixture-of-Experts computation.
+Locust also incorporates sparse Mixture-of-Experts computation.
 
 Instead of activating every expert for every token, a routing mechanism selects a subset of experts.
 
@@ -120,11 +120,11 @@ The objective is to increase model capacity while keeping the active computation
 
 ## 4. Recurrent Weight-Shared Computation
 
-Another important architectural distinction in Pirion is its approach to recurrent computation.
+Another important architectural distinction in Locust is its approach to recurrent computation.
 
-Rather than introducing a small number of isolated recurrent layers into an otherwise conventional Transformer stack, Pirion explores applying the same computational layer repeatedly in a loop.
+Rather than introducing a small number of isolated recurrent layers into an otherwise conventional Transformer stack, Locust explores applying the same computational layer repeatedly in a loop.
 
-Pirion explores iterative application of the same layer, with parameters shared across successive computational iterations.
+Locust explores iterative application of the same layer, with parameters shared across successive computational iterations.
 
 Conceptually:
 
@@ -185,7 +185,7 @@ These measurements characterize the linear attention implementation and should b
 
 ## 6. Architectural Motivation
 
-Pirion explores several complementary directions in neural network architecture design.
+Locust explores several complementary directions in neural network architecture design.
 
 Rather than relying exclusively on conventional Transformer components, it investigates how different computational mechanisms can be integrated into a unified architecture.
 
@@ -201,7 +201,7 @@ The broader objective is to investigate architectures that combine expressive re
 
 ## 7. Research Direction
 
-Pirion is an experimental research project. Its components are being investigated through implementation, training experiments, and performance measurements.
+Locust is an experimental research project. Its components are being investigated through implementation, training experiments, and performance measurements.
 
 Future work includes:
 
