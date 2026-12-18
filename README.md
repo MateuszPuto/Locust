@@ -179,23 +179,7 @@ Several characteristics are particularly interesting:
 
 These measurements characterize the linear attention implementation and should be distinguished from end-to-end model training benchmarks.
 
-## 6. Architectural Motivation
-
-Locust explores several complementary directions in neural network architecture design.
-
-Rather than relying exclusively on conventional Transformer components, it investigates how different computational mechanisms can be integrated into a unified architecture.
-
-The principal ideas are:
-
-- Learned multiplicative kernel transformations for attention.
-- Linear-complexity causal information aggregation.
-- Local temporal processing through causal convolution.
-- Increased parameter capacity through sparse expert activation.
-- Additional computational depth through weight-shared recurrence.
-
-The broader objective is to investigate architectures that combine expressive representation learning with efficient computation and improved long-context scalability.
-
-## 7. Research Direction
+## 6. Research Direction
 
 Locust is an experimental research project. Its components are being investigated through implementation, training experiments, and performance measurements.
 
