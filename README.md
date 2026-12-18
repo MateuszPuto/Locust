@@ -1,6 +1,6 @@
 # Pirion
 
-**Pirion is an experimental neural network architecture exploring efficient attention, learned kernel transformations, causal convolution, sparse computation, and recurrent depth.**
+**Pirion is an experimental neural network architecture implementing efficient attention, learned kernel transformations, causal convolution, sparse computation, and recurrent depth.**
 
 The architecture investigates alternatives to conventional Transformer designs, with particular emphasis on maintaining computational efficiency over long contexts while introducing more expressive information-processing mechanisms.
 
