@@ -124,11 +124,7 @@ Another important architectural distinction in Pirion is its approach to recurre
 
 Rather than introducing a small number of isolated recurrent layers into an otherwise conventional Transformer stack, Pirion explores applying the same computational layer repeatedly in a loop.
 
-The distinction is fundamental.
-
-In a conventional architecture with a few recurrent layers, recurrence is an additional component inserted into an otherwise independently parameterized sequence of layers.
-
-Pirion instead explores iterative application of the same layer, with parameters shared across successive computational iterations.
+Pirion explores iterative application of the same layer, with parameters shared across successive computational iterations.
 
 Conceptually:
 
