@@ -83,7 +83,7 @@ Pirion incorporates causal 1D convolution directly into its attention processing
 Instead of treating attention as the final token-mixing operation, the architecture applies convolution to the gated attention outputs.
 
 The resulting computation is:
-
+```
 $$
 Y_{\mathrm{gated}}
 =
@@ -97,6 +97,7 @@ Y_{\mathrm{conv}}=
 \mathrm{Conv1D}_{\mathrm{causal}}
 (Y_{\mathrm{gated}})
 $$
+```
 
 The convolution uses left-side padding to ensure that no future information can influence the current timestep.
 
