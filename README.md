@@ -22,9 +22,9 @@ Rather than directly using conventional softmax attention or a fixed positive fe
 
 First, a positive feature representation is obtained:
 
-\[
+$$
 \phi(x)=\operatorname{softplus}(x)+\epsilon
-\]
+$$
 
 The features are then transformed in logarithmic space:
 
