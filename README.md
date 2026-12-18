@@ -74,8 +74,6 @@ $$
 
 This formulation allows causal attention to be computed using cumulative states without explicitly constructing a quadratic attention matrix.
 
-The resulting attention mechanism has linear sequence-length complexity for a fixed feature dimension.
-
 ## 2. Causal Convolution over Attention Outputs
 
 Locust incorporates causal 1D convolution directly into its attention processing pipeline.
