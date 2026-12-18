@@ -154,7 +154,7 @@ At 15,000 steps, the model had processed approximately 737 million bytes, corres
 
 These preliminary results demonstrate that the architecture can learn meaningful statistical structure directly from byte-level sequences, even with a relatively small parameter budget.
 
-The results provide an encouraging foundation for further scaling experiments. Independent validation and controlled comparisons against alternative architectures remain necessary to establish generalisation performance.
+The results provide an encouraging foundation for further scaling experiments.
 
 ### Linear Attention Performance
 
