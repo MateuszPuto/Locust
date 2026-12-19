@@ -146,7 +146,7 @@ The approach explores whether iterative refinement using shared parameters can p
 
 ### Initial 25M-Parameter Experiment
 
-The initial 25-million-parameter byte-level experiment demonstrated promising learning capabilities. During training, the model achieved a perplexity of approximately **2.97 after 3,500 steps**, improving further to approximately **2.70 after 15,000 steps**.
+The initial 25-million-parameter byte-level experiment demonstrated promising learning capabilities. During training, the model's cross-entropy decreased from approximately **1.57 bits per byte after 3,500 steps** to **1.43 bits per byte after 15,000 steps**.
 
 At 15,000 steps, the model had processed approximately 737 million bytes, corresponding to roughly 29.5 bytes per parameter.
 
